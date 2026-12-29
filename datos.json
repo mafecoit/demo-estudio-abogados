@@ -1,0 +1,137 @@
+{
+  "demo": true,
+  "autor_web": { "nombre": "Mauricio Córdova", "whatsapp": "931752869" },
+
+  "estudio": {
+    "nombre": "Estudio Modelo",
+    "complemento": "Abogados",
+    "iniciales": "EM",
+    "logo": "",
+    "titular": "Defensa legal estratégica con experiencia y compromiso.",
+    "presentacion": "Asesoría y defensa legal para personas y empresas, con atención directa y seguimiento de cada caso.",
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "dominio": "mafecoit.github.io/demo-estudio-abogados"
+  },
+
+  "colores": { "principal": "#4A1F2B", "acento": "#8A5A2B" },
+
+  "abogado": {
+    "nombre": "Abg. Nombre Apellido",
+    "colegiatura": "Registro CALL N.° 0000",
+    "experiencia": "10 años de experiencia",
+    "biografia": [
+      "Aquí va una presentación breve: universidad, trayectoria y tipo de casos que atiende con más frecuencia.",
+      "Su forma de trabajo se basa en la comunicación clara, el análisis de cada caso y el manejo confidencial de la información."
+    ],
+    "foto_inicio": "",
+    "foto_perfil": ""
+  },
+
+  "contacto": {
+    "whatsapp": "",
+    "telefono": "000 000 000",
+    "correo": "contacto@estudio-modelo.example",
+    "direccion": "Av. Ejemplo 123, oficina 201, Trujillo",
+    "mapa": "",
+    "horario": "Lunes a viernes, de 9:00 a. m. a 1:00 p. m. y de 3:00 p. m. a 6:00 p. m.",
+    "modalidad": "Consultas presenciales en Trujillo y virtuales en todo el Perú",
+    "respuesta": "Te responderemos por WhatsApp para coordinar tu consulta."
+  },
+
+  "redes": { "Facebook": "", "Instagram": "", "TikTok": "" },
+
+  "resenas": [],
+
+  "areas": [
+    {
+      "nombre": "Derecho de Familia",
+      "archivo": "derecho-familia",
+      "imagen": "area-familia.webp",
+      "titulo_google": "Abogado de familia en Trujillo: alimentos, divorcio y tenencia",
+      "resumen": "Pensión de alimentos, divorcio, tenencia y régimen de visitas.",
+      "introduccion": "Acompañamiento legal en decisiones familiares, con un trato reservado y cuidando siempre a los hijos.",
+      "servicios": [
+        ["Pensión de alimentos", "Demanda, aumento, reducción o exoneración de la pensión, y cobro de pensiones atrasadas."],
+        ["Divorcio", "De mutuo acuerdo o por causal, con orientación sobre la vía que corresponde a cada caso."],
+        ["Tenencia y régimen de visitas", "Acuerdos y procesos sobre con quién vive el menor y cómo se comparte el tiempo."],
+        ["Reconocimiento de paternidad", "Procesos de filiación y prueba de ADN."],
+        ["Medidas de protección", "Orientación y patrocinio en casos de violencia familiar."],
+        ["Bienes del matrimonio", "Separación de patrimonios y liquidación de la sociedad de gananciales."]
+      ],
+      "preguntas": [
+        ["¿Qué necesito para pedir una pensión de alimentos?", "Por lo general, la partida de nacimiento del menor y documentos que muestren sus gastos. En la consulta se revisa qué tienes y qué falta."],
+        ["¿Puedo divorciarme si mi pareja no está de acuerdo?", "Sí, existe el divorcio por causal. En la consulta se evalúa qué causal se aplica y qué pruebas hacen falta."]
+      ]
+    },
+    {
+      "nombre": "Derecho Laboral",
+      "archivo": "derecho-laboral",
+      "imagen": "area-laboral.webp",
+      "titulo_google": "Abogado laboral en Trujillo: despido arbitrario y beneficios sociales",
+      "resumen": "Despido arbitrario, CTS, gratificaciones y beneficios no pagados.",
+      "introduccion": "Asesoría a trabajadores y empresas en despidos, pagos pendientes y conflictos en el trabajo.",
+      "servicios": [
+        ["Despido arbitrario", "Evaluación del despido y reclamo de indemnización o reposición, según el caso."],
+        ["Beneficios sociales", "Reclamo de CTS, gratificaciones, vacaciones y otros pagos pendientes."],
+        ["Trabajo sin contrato o con recibos", "Reconocimiento del vínculo laboral cuando en los hechos hubo una relación de trabajo."],
+        ["Hostilidad laboral", "Orientación ante rebajas de sueldo, traslados injustificados o maltrato."],
+        ["Accidentes de trabajo", "Reclamo de indemnización por daños ocurridos en el trabajo."],
+        ["Asesoría a empresas", "Contratos, procedimientos disciplinarios e inspecciones laborales."]
+      ],
+      "preguntas": [
+        ["Me despidieron, ¿qué hago primero?", "Guarda tu carta de despido, boletas, contrato y mensajes. Los plazos para reclamar son cortos, así que conviene consultar cuanto antes."],
+        ["¿Debo firmar mi liquidación?", "Antes de firmar, revisa que los montos sean correctos. Si tienes dudas, trae el documento a la consulta."]
+      ]
+    },
+    {
+      "nombre": "Derecho Penal",
+      "archivo": "derecho-penal",
+      "imagen": "area-penal.webp",
+      "titulo_google": "Abogado penalista en Trujillo: denuncias, investigaciones y audiencias",
+      "resumen": "Denuncias, declaraciones, investigaciones fiscales y audiencias.",
+      "introduccion": "Defensa de personas investigadas y representación de agraviados, desde la primera citación.",
+      "servicios": [
+        ["Citaciones y declaraciones", "Acompañamiento ante la Policía y la Fiscalía."],
+        ["Investigación fiscal", "Defensa durante las diligencias y la investigación preparatoria."],
+        ["Detenciones", "Asistencia legal ante una detención y en audiencias de prisión preventiva."],
+        ["Juicio y apelaciones", "Preparación de la defensa, audiencias y recursos."],
+        ["Representación de agraviados", "Denuncia, seguimiento del caso y reparación civil."],
+        ["Acuerdos y salidas alternativas", "Evaluación de las opciones que la ley permite en cada caso."]
+      ],
+      "preguntas": [
+        ["Me citaron a declarar, ¿necesito abogado?", "Es recomendable ir acompañado de un abogado y conocer antes de qué trata la investigación."],
+        ["Un familiar está detenido, ¿qué información debo tener?", "El nombre completo, la comisaría o dependencia donde está y la hora aproximada de la detención."]
+      ]
+    },
+    {
+      "nombre": "Derecho Civil",
+      "archivo": "derecho-civil",
+      "imagen": "area-civil.webp",
+      "titulo_google": "Abogado civil en Trujillo: desalojo, herencias, contratos y deudas",
+      "resumen": "Desalojos, herencias, contratos, deudas y propiedad.",
+      "introduccion": "Soluciones en asuntos de propiedad, herencias, contratos y deudas, negociando cuando conviene.",
+      "servicios": [
+        ["Desalojo", "Recuperación de inmuebles por falta de pago, fin de contrato u ocupación precaria."],
+        ["Herencias", "Sucesión intestada, testamentos y división de bienes entre herederos."],
+        ["Contratos", "Redacción y revisión de contratos de compraventa, alquiler y préstamo."],
+        ["Cobro de deudas", "Cartas notariales, conciliación y procesos de cobro."],
+        ["Propiedad y terrenos", "Prescripción adquisitiva, títulos y problemas de linderos."],
+        ["Indemnizaciones", "Reclamo por daños y perjuicios."]
+      ],
+      "preguntas": [
+        ["Mi inquilino no paga, ¿puedo sacarlo por mi cuenta?", "No es recomendable: podría traerte problemas legales. En la consulta se revisa tu contrato y la vía que corresponde."],
+        ["Un familiar falleció sin testamento, ¿qué sigue?", "Normalmente se tramita la sucesión intestada para declarar a los herederos. Puede hacerse por vía notarial o judicial, según el caso."]
+      ]
+    }
+  ],
+
+  "preguntas": [
+    ["¿Cómo puedo solicitar una consulta?", "Escríbenos por WhatsApp o usa el formulario de contacto. Cuéntanos brevemente tu caso para orientarte y coordinar la atención."],
+    ["¿Atienden consultas presenciales y virtuales?", "Sí. La modalidad se coordina según el tipo de asunto y lo que te resulte más cómodo."],
+    ["¿Qué documentos debo enviar?", "Para empezar basta una descripción breve de los hechos. Si el caso necesita documentos, te indicaremos cuáles."],
+    ["¿Lo que cuento es confidencial?", "Sí. La información que compartes se maneja con reserva."],
+    ["¿Atienden asuntos fuera de Trujillo?", "Sí. La forma de atención depende del caso y del lugar donde se tramite."],
+    ["¿Atienden urgencias fuera del horario?", "Escríbenos por WhatsApp para consultar disponibilidad."]
+  ]
+}
